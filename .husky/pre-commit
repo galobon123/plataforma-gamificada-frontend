@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+echo "🔍 [pre-commit] Verificando archivos staged (eslint, stylelint, prettier)..."
+npm run check:staged
